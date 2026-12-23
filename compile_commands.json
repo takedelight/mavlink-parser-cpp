@@ -1,0 +1,6 @@
+[
+{
+  "directory": "c:\\Users\\nikol\\projects\\cpp_mavlink_parser",
+  "arguments": ["C:\\msys64\\ucrt64\\bin\\x86_64-w64-mingw32-g++.exe", "-c", "-m64", "-fvisibility=hidden", "-fvisibility-inlines-hidden", "-O3", "-std=c++20", "-Ithird_party\\mavlink\\c_library_v2", "-Ithird_party\\mavlink\\c_library_v2\\ardupilotmega", "-DNDEBUG", "-o", "build\\.objs\\cpp_mavlink_parser\\mingw\\x86_64\\release\\src\\main.cpp.obj", "src\\main.cpp"],
+  "file": "src\\main.cpp"
+}]
